@@ -11,3 +11,5 @@ if __name__ == "__main__":
         print(f"Ошибка игры: {e}")
     except Exception as e:
         print(f"Неизвестная ошибка: {e}")
+    finally:
+        print("Игра завершена. До свидания!")
